@@ -1,3 +1,5 @@
+<img width="1356" height="743" alt="image" src="https://github.com/user-attachments/assets/5ed66404-59a8-43fb-afe5-420fcb5d8dd9" />
+
 # LFS Camera Plugin
 
 Allows to select / deselect cameras for training.
