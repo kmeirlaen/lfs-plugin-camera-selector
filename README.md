@@ -1,4 +1,5 @@
-<img width="1356" height="743" alt="image" src="https://github.com/user-attachments/assets/5ed66404-59a8-43fb-afe5-420fcb5d8dd9" />
+<img width="528" height="744" alt="image" src="https://github.com/user-attachments/assets/c7bcd5d9-0cce-4b20-af7b-e24799b9deb5" />
+
 
 # LFS Camera Plugin
 
