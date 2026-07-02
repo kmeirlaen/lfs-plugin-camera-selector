@@ -1,0 +1,9 @@
+# LFS Camera Plugin
+
+Allows to select / deselect cameras for training.
+
+- random: select a % of random cameras
+- every N camera: select very N camera in the dataset
+- distinct: only select cameras that are distinct enough - cameras covering the same as other cameras will be selected
+-- use this to deselect cameras that are very near to eachother
+- crop box visiblity: create a crop box in the dataset and use this to select only cameras tha cover the crop box. Allows for setting a minimum % of cover before selecting
