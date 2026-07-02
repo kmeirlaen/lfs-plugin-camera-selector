@@ -1,0 +1,69 @@
+body.camera-selector-panel {
+    padding: 0;
+    margin: 0;
+}
+
+.camera-selector-shell {
+    display: flex;
+    flex-direction: column;
+    gap: 10dp;
+    padding: 8dp 0 0 0;
+}
+
+.camera-selector-section {
+    display: flex;
+    flex-direction: column;
+    gap: 6dp;
+}
+
+.camera-selector-status {
+    flex-direction: row;
+    gap: 18dp;
+    padding-bottom: 4dp;
+}
+
+.camera-selector-stat {
+    display: flex;
+    gap: 6dp;
+}
+
+.camera-selector-stat-label,
+.camera-selector-target {
+    color: #a0a8b7;
+}
+
+.camera-selector-stat-value {
+    color: #eaf2ff;
+    font-weight: bold;
+}
+
+.camera-selector-section-title {
+    color: #eaf2ff;
+    font-weight: bold;
+}
+
+.camera-selector-percent-row,
+.camera-selector-number-row {
+    margin: 0;
+}
+
+.camera-selector-number-row .number-input {
+    width: 96dp;
+}
+
+.camera-selector-apply {
+    width: 100%;
+}
+
+.camera-selector-actions {
+    display: flex;
+    gap: 6dp;
+}
+
+.camera-selector-action {
+    flex: 1;
+}
+
+#im-root {
+    width: 100%;
+}

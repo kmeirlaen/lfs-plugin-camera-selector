@@ -1,0 +1,74 @@
+<rml>
+<head>
+  <link type="text/rcss" href="main_panel.rcss"/>
+</head>
+<body id="body" data-model="camera_selector_panel" class="plugin-panel camera-selector-panel">
+  <div class="camera-selector-shell">
+    <div class="camera-selector-section camera-selector-status">
+      <div class="camera-selector-stat">
+        <span class="camera-selector-stat-label">Cameras</span>
+        <span class="camera-selector-stat-value">{{camera_count}}</span>
+      </div>
+      <div class="camera-selector-stat">
+        <span class="camera-selector-stat-label">Enabled</span>
+        <span class="camera-selector-stat-value">{{enabled_count}}</span>
+      </div>
+    </div>
+
+    <div class="camera-selector-section camera-selector-random">
+      <div class="camera-selector-section-title">Random Selection</div>
+      <div class="setting-row setting-row--aligned camera-selector-percent-row">
+        <span class="setting-row__label-col">Percentage</span>
+        <div class="setting-row__control-col setting-row__control-col--slider">
+          <input type="range" class="setting-slider" data-value="percentage" min="0" max="100" step="1" />
+        </div>
+      </div>
+      <div class="camera-selector-target">Target enabled: {{random_target}}</div>
+      <button class="btn btn--primary camera-selector-apply" data-event-click="apply_random()">Apply Selection</button>
+    </div>
+
+    <div class="camera-selector-section camera-selector-every-n">
+      <div class="camera-selector-section-title">Every N Camera</div>
+      <div class="setting-row camera-selector-number-row">
+        <span class="prop-label">Every N</span>
+        <input type="text" class="number-input" data-value="every_n" />
+        <button class="num-step-btn" data-event-mousedown="step_every_n(-1)">-</button>
+        <button class="num-step-btn" data-event-mousedown="step_every_n(1)">+</button>
+      </div>
+      <div class="camera-selector-target">Target enabled: {{every_n_target}}</div>
+      <button class="btn btn--primary camera-selector-apply" data-event-click="apply_every_n()">Apply Selection</button>
+    </div>
+
+    <div class="camera-selector-section camera-selector-distinct">
+      <div class="camera-selector-section-title">Distinct</div>
+      <div class="setting-row setting-row--aligned camera-selector-percent-row">
+        <span class="setting-row__label-col">Max overlap</span>
+        <div class="setting-row__control-col setting-row__control-col--slider">
+          <input type="range" class="setting-slider" data-value="distinct_overlap" min="0" max="100" step="1" />
+        </div>
+      </div>
+      <div class="camera-selector-target">Target enabled: {{distinct_target}}</div>
+      <div class="camera-selector-actions">
+        <button class="btn btn--secondary camera-selector-action" data-event-click="calculate_distinct()">Calculate</button>
+        <button class="btn btn--primary camera-selector-action" data-event-click="apply_distinct()">Apply</button>
+      </div>
+    </div>
+
+    <div class="camera-selector-section camera-selector-cropbox">
+      <div class="camera-selector-section-title">Crop Box Visibility</div>
+      <div class="setting-row setting-row--aligned camera-selector-percent-row">
+        <span class="setting-row__label-col">Min frame</span>
+        <div class="setting-row__control-col setting-row__control-col--slider">
+          <input type="range" class="setting-slider" data-value="cropbox_coverage" min="0" max="100" step="1" />
+        </div>
+      </div>
+      <div class="camera-selector-target">Target enabled: {{cropbox_target}}</div>
+      <div class="camera-selector-actions">
+        <button class="btn btn--secondary camera-selector-action" data-event-click="calculate_cropbox()">Calculate</button>
+        <button class="btn btn--primary camera-selector-action" data-event-click="apply_cropbox()">Apply</button>
+      </div>
+    </div>
+    <div id="im-root"></div>
+  </div>
+</body>
+</rml>
